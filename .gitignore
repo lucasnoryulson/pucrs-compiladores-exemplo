@@ -1,0 +1,6 @@
+*.class
+*.zip
+.DS_Store
+Yylex.java~
+y.output
+*.old

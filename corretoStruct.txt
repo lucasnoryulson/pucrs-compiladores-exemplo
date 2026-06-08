@@ -1,0 +1,32 @@
+int i;
+double x;
+bool b;
+
+struct DATA {
+    int dia;
+    int mes;
+    int ano;
+}
+
+struct ALUNO {
+    int matricula;
+    string nome;
+    DATA dnasc;
+    bool ativo;
+}
+
+ALUNO alu1;
+ALUNO alu2;
+DATA d1;
+DATA d2;
+
+void main() {
+    alu1.matricula = 1001;
+    alu1.ativo = b;
+    d1.dia = 15;
+    d1.mes = 3;
+    d1.ano = 2024;
+    alu1.dnasc = d1;
+    alu2 = alu1;
+    i = alu1.matricula + 1;
+}

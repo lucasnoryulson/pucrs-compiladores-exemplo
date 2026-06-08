@@ -1,0 +1,14 @@
+struct Point {
+    int x;
+    int y;
+}
+
+Point p;
+int i;
+double d;
+
+void main() {
+    i.x = 5;
+    p.z = 3;
+    p.x = d;
+}
